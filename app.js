@@ -5,6 +5,7 @@ const STORAGE_KEYS = {
 };
 
 const AUTHENTICATOR_URL = "https://github.com/Sifi-bot/treasd/releases/download/asas/AutenticadorArena.exe";
+const AUTHENTICATOR_APK_URL = "https://github.com/Sifi-bot/treasd/releases/download/asas/AutenticadorArea.apk";
 
 const quizQuestions = [
   {
