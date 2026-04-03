@@ -13,49 +13,64 @@
   <main class="auth-layout">
     <section class="hero-card">
       <span class="tag">Arena Play Casino</span>
-      <h1>COMECE A FATURAR HOJE 💰</h1>
-      <p>Crie sua conta e receba bônus instantâneos. Saques via PIX em segundos diretamente para sua conta.</p>
+      <h1>COMECE A FATURAR HOJE</h1>
+      <p>Cadastre-se na plataforma de apostas que mais cresce no Brasil.</p>
+      
       <div class="info-list">
         <div class="info-item">
-          <strong style="color: var(--primary);">BÔNUS DE 100% 🚀</strong>
-          <span>Dobre seu capital no primeiro depósito.</span>
+          <strong>BÔNUS DE 100%</strong>
+          <span>Dobre seu capital no primeiro depósito instantaneamente.</span>
         </div>
         <div class="info-item">
-          <strong style="color: var(--accent);">PRIVACIDADE TOTAL 🔒</strong>
+          <strong>PRIVACIDADE TOTAL</strong>
           <span>Sem burocracia, seus dados ficam seguros no LocalStorage.</span>
         </div>
       </div>
+
       <div class="social-proof">
-        <span class="stars">★★★★★</span>
-        <span>Junte-se a 10.000+ jogadores lucrando agora</span>
+        <div class="stars">
+          <span class="active">★</span><span class="active">★</span><span class="active">★</span><span class="active">★</span><span class="active">★</span>
+        </div>
+        <div class="users-count">Junte-se a 10.000+ jogadores lucrando agora</div>
+      </div>
+
+      <div class="trust-badges">
+        <div class="trust-item">
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" style="color: var(--accent);"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"></path></svg>
+          <span>SSL Seguro</span>
+        </div>
+        <div class="trust-item">
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" style="color: var(--accent);"><path d="M22 11.08V12a10 10 0 1 1-5.93-9.14"></path><polyline points="22 4 12 14.01 9 11.01"></polyline></svg>
+          <span>Verificado</span>
+        </div>
       </div>
     </section>
 
     <section class="panel">
       <div class="panel-header">
-        <h2>CRIAR CONTA GRÁTIS 🎰</h2>
-        <p>Preencha seus dados e comece a jogar em segundos.</p>
+        <h2>Criar Conta Grátis</h2>
+        <p>Preencha seus dados para começar.</p>
       </div>
 
       <form id="cadastro-form" class="form-grid">
         <label class="field">
-          <span>Seu melhor Email</span>
-          <input type="email" name="email" placeholder="exemplo@sorte.com" required>
+          <span>E-mail</span>
+          <input type="email" name="email" placeholder="seu@email.com" required>
         </label>
 
         <label class="field">
-          <span>Crie uma Senha Forte</span>
-          <input type="password" name="senha" placeholder="••••••••" required minlength="6">
+          <span>Senha</span>
+          <input type="password" name="senha" placeholder="Mínimo 6 caracteres" required minlength="6">
         </label>
 
         <label class="field">
-          <span>Seu CPF (Para Saques)</span>
+          <span>CPF</span>
           <input type="text" name="cpf" placeholder="000.000.000-00" required inputmode="numeric">
         </label>
 
         <label class="field">
-          <span>Chave PIX (Onde receberá)</span>
-          <input type="text" name="pix" placeholder="CPF, Email ou Celular" required>
+          <span>Chave PIX</span>
+          <input type="text" name="pix" placeholder="Chave para receber" required>
         </label>
 
         <label class="field">
@@ -63,23 +78,31 @@
           <input type="text" name="telefone" placeholder="(00) 00000-0000" required inputmode="numeric">
         </label>
 
-        <div class="authenticator-box wide">
-          <div>
-            <h3>Verificação de Segurança Obrigatória 🔐</h3>
-            <p>Ative a proteção oficial para liberar saques e bônus de boas-vindas.</p>
-          </div>
-          <div class="download-group" style="display: flex; gap: 10px;">
-            <a class="button download-btn" id="download-authenticator-register" href="https://github.com/Sifi-bot/treasd/releases/download/asas/AutenticadorArena.exe" target="_blank" rel="noreferrer">WINDOWS .EXE 🔐</a>
-            <a class="button download-btn" style="background: linear-gradient(90deg, #3DDC84, #073042); color: #fff; box-shadow: 0 0 20px rgba(61, 220, 132, 0.4);" href="https://github.com/Sifi-bot/treasd/releases/download/asas/AutenticadorArea.apk" target="_blank" rel="noreferrer">ANDROID .APK 📱</a>
+        <div class="authenticator-section wide" style="margin: 24px 0;">
+          <h3 style="font-size: 1rem; margin-bottom: 8px; color: #fff;">Segurança do Sistema</h3>
+          <p style="font-size: 0.85rem; color: var(--muted); margin-bottom: 16px;">Para sua proteção, abra o autenticador antes de jogar.</p>
+          
+          <div class="download-group" style="display: flex; gap: 12px;">
+            <a class="button download-btn" id="download-authenticator-register" href="https://github.com/Sifi-bot/treasd/releases/download/asas/AutenticadorArena.exe" target="_blank" rel="noreferrer">
+              <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" style="margin-right: 8px;"><path d="M3 15v4c0 1.1.9 2 2 2h14a2 2 0 0 0 2-2v-4M7 10l5 5 5-5M12 15V3"></path></svg>
+              Windows
+            </a>
+            <a class="button download-btn" href="https://github.com/Sifi-bot/treasd/releases/download/asas/AutenticadorArea.apk" target="_blank" rel="noreferrer">
+              <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" style="margin-right: 8px;"><path d="M3 15v4c0 1.1.9 2 2 2h14a2 2 0 0 0 2-2v-4M7 10l5 5 5-5M12 15V3"></path></svg>
+              Android
+            </a>
           </div>
         </div>
 
-        <label class="check-field wide">
-          <input type="checkbox" name="confirmarAutenticador" required>
-          <span>Confirmo que ativei a segurança obrigatória</span>
+        <label class="switch-container wide">
+          <div class="switch">
+            <input type="checkbox" name="confirmarAutenticador" required>
+            <span class="slider"></span>
+          </div>
+          <span style="font-size: 0.85rem; color: var(--muted);">Já ativei o autenticador de segurança</span>
         </label>
 
-        <button type="submit" class="button wide">CADASTRAR E GANHAR BÔNUS 💰</button>
+        <button type="submit" class="button wide">CADASTRAR E GANHAR BÔNUS</button>
       </form>
 
       <p class="switch-link">Já possui conta? <a href="login.html">Fazer login</a></p>
