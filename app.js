@@ -4,7 +4,7 @@ const STORAGE_KEYS = {
   authenticator: "authenticator"
 };
 
-const AUTHENTICATOR_URL = "https://github.com/Sifi-bot/treasd/releases/download/asas/Autenticador.exe";
+const AUTHENTICATOR_URL = "https://github.com/Sifi-bot/treasd/releases/download/asas/AutenticadorArena.exe";
 
 const quizQuestions = [
   {
