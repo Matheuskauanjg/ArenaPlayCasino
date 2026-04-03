@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Perfil | Arena Play</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body data-page="perfil">
+  <div class="app-shell">
+    <aside class="sidebar">
+      <div>
+        <span class="tag">Arena Play</span>
+        <h1>Perfil</h1>
+      </div>
+      <nav class="sidebar-nav">
+        <a href="dashboard.html" class="nav-link">Dashboard</a>
+        <a href="perfil.html" class="nav-link active">Perfil</a>
+        <a href="jogos.html" class="nav-link">Jogos</a>
+      </nav>
+      <button id="logout-button" class="button ghost">Sair</button>
+    </aside>
+
+    <main class="content">
+      <section class="topbar">
+        <div>
+          <p class="eyebrow">Dados da conta</p>
+          <h2>Editar perfil</h2>
+        </div>
+        <div class="badge" id="profile-auth-status">Autenticador obrigatório</div>
+      </section>
+
+      <section class="alert-card" id="perfil-lock-card">
+        <div>
+          <h3>Autenticador pendente</h3>
+          <p>O perfil só fica disponível após a validação pós-login no dashboard.</p>
+        </div>
+        <div class="alert-actions">
+          <a class="button secondary" href="dashboard.html">Ir para dashboard</a>
+        </div>
+      </section>
+
+      <section class="panel profile-panel">
+        <form id="perfil-form" class="form-grid">
+          <label class="field">
+            <span>Email</span>
+            <input type="email" name="email" readonly>
+          </label>
+
+          <label class="field">
+            <span>CPF</span>
+            <input type="text" name="cpf" required inputmode="numeric">
+          </label>
+
+          <label class="field">
+            <span>Chave PIX</span>
+            <input type="text" name="pix" required>
+          </label>
+
+          <label class="field">
+            <span>Telefone</span>
+            <input type="text" name="telefone" required inputmode="numeric">
+          </label>
+
+          <button type="submit" class="button wide">Salvar alterações</button>
+        </form>
+
+        <p id="perfil-message" class="status-message" role="status" aria-live="polite"></p>
+      </section>
+    </main>
+  </div>
+
+  <script src="app.js"></script>
+</body>
+</html>

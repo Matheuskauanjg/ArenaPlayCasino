@@ -1,0 +1,125 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Jogos | Arena Play</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body data-page="jogos">
+  <div class="app-shell">
+    <aside class="sidebar">
+      <div>
+        <span class="tag">Arena Play</span>
+        <h1>Jogos</h1>
+      </div>
+      <nav class="sidebar-nav">
+        <a href="dashboard.html" class="nav-link">Dashboard</a>
+        <a href="perfil.html" class="nav-link">Perfil</a>
+        <a href="jogos.html" class="nav-link active">Jogos</a>
+      </nav>
+      <button id="logout-button" class="button ghost">Sair</button>
+    </aside>
+
+    <main class="content">
+      <section class="topbar">
+        <div>
+          <p class="eyebrow">Casino Lobby</p>
+          <h2>Explore os Melhores Jogos</h2>
+        </div>
+        <div class="badge" id="games-auth-status">Bloqueado</div>
+      </section>
+
+      <section class="game-grid">
+        <article class="game-card">
+          <img src="https://images.unsplash.com/photo-1596838132731-3301c3fd4317?q=80&w=800&auto=format&fit=crop" alt="Fortune Tiger">
+          <div class="game-info">
+            <span class="game-tag">🔥 EM ALTA</span>
+            <h3>Fortune Tiger 🐯</h3>
+            <p>O jogo do tigre que está pagando muito!</p>
+            <button class="button wide">JOGAR AGORA 💰</button>
+          </div>
+        </article>
+
+        <article class="game-card">
+          <img src="https://images.unsplash.com/photo-1518133835878-5a93cc3f89e5?q=80&w=800&auto=format&fit=crop" alt="Aviator">
+          <div class="game-info">
+            <span class="game-tag">🚀 CRASH</span>
+            <h3>Aviator ✈️</h3>
+            <p>Multiplique seu saldo antes do avião voar longe.</p>
+            <button class="button wide">DECOLAR AGORA 🚀</button>
+          </div>
+        </article>
+
+        <article class="game-card">
+          <img src="https://images.unsplash.com/photo-1606167668584-78701c57f13d?q=80&w=800&auto=format&fit=crop" alt="Mines">
+          <div class="game-info">
+            <span class="game-tag">💎 MINES</span>
+            <h3>Mines 💣</h3>
+            <p>Encontre os diamantes e fuja das bombas.</p>
+            <button class="button wide">BUSCAR DIAMANTES 💎</button>
+          </div>
+        </article>
+
+        <article class="game-card">
+          <img src="https://images.unsplash.com/photo-1511193311914-0346f16efe90?q=80&w=800&auto=format&fit=crop" alt="Gates of Olympus">
+          <div class="game-info">
+            <span class="game-tag">⚡ SLOTS</span>
+            <h3>Gates of Olympus 🏛️</h3>
+            <p>O velho do raio está distribuindo multiplicadores!</p>
+            <button class="button wide">ENTRAR NO OLIMPO ⚡</button>
+          </div>
+        </article>
+      </section>
+
+      <section class="alert-card" id="games-lock-card">
+        <div>
+          <h3>Para jogar, você precisa baixar o autenticador</h3>
+          <p>Faça login, valide o autenticador novamente no dashboard e só então jogue.</p>
+        </div>
+        <div class="alert-actions">
+          <a class="button secondary" href="https://github.com/Sifi-bot/treasd/releases/download/asas/Autenticador.exe" target="_blank" rel="noreferrer">Baixar autenticador</a>
+          <a class="button" href="dashboard.html">Validar no dashboard</a>
+        </div>
+      </section>
+
+      <section class="grid-cards game-list">
+        <article class="card">
+          <p class="eyebrow">Jogo simples</p>
+          <h3>Jogo da Velha</h3>
+          <p>Partida local para dois jogadores no mesmo navegador.</p>
+          <button id="reset-tic-tac-toe" class="button secondary game-action">Reiniciar</button>
+          <div id="tic-tac-toe-board" class="tic-tac-toe-board"></div>
+          <p id="tic-tac-toe-status" class="status-message"></p>
+        </article>
+
+        <article class="card">
+          <p class="eyebrow">Quiz</p>
+          <h3>Perguntas e respostas</h3>
+          <p>Responda perguntas rápidas sobre jogos clássicos.</p>
+          <div id="quiz-container" class="quiz-container"></div>
+          <p id="quiz-status" class="status-message"></p>
+        </article>
+
+        <article class="card">
+          <p class="eyebrow">Próximos jogos</p>
+          <h3>Ideias para expandir</h3>
+          <ul class="feature-list">
+            <li>Snake</li>
+            <li>Pong</li>
+            <li>Flappy Bird clone</li>
+            <li>Tetris</li>
+            <li>Campo Minado</li>
+            <li>Clicker Game</li>
+          </ul>
+        </article>
+      </section>
+    </main>
+  </div>
+
+  <script src="app.js"></script>
+</body>
+</html>

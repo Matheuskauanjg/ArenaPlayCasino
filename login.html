@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Login | Arena Play</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body data-page="login">
+  <main class="auth-layout">
+    <section class="hero-card">
+      <span class="tag">Arena Play Casino</span>
+      <h1>GANHE AGORA MESMO 💰</h1>
+      <p>Aposte e Saque em Segundos. Entre e multiplique seu saldo na plataforma mais agressiva do mercado.</p>
+      <div class="info-list">
+        <div class="info-item">
+          <strong style="color: var(--primary);">SAQUES VIA PIX 💸</strong>
+          <span>Receba seus ganhos em segundos direto na conta.</span>
+        </div>
+        <div class="info-item">
+          <strong style="color: var(--accent);">PROMOÇÃO ATIVA 🚀</strong>
+          <span>Bônus de 100% no seu primeiro depósito hoje!</span>
+        </div>
+      </div>
+      <div class="social-proof">
+        <span class="stars">★★★★★</span>
+        <span>Mais de 10.000 usuários ativos lucrando</span>
+      </div>
+    </section>
+
+    <section class="panel">
+      <div class="panel-header">
+        <h2>COMEÇAR A GANHAR 💰</h2>
+        <p>Acesse sua conta e sinta a emoção do cassino.</p>
+      </div>
+
+      <form id="login-form" class="form-grid">
+        <label class="field">
+          <span>Seu melhor Email</span>
+          <input type="email" name="email" placeholder="exemplo@sorte.com" required>
+        </label>
+
+        <label class="field">
+          <span>Sua Senha de Acesso</span>
+          <input type="password" name="senha" placeholder="••••••••" required minlength="6">
+        </label>
+
+        <div class="authenticator-box">
+          <div>
+            <h3>Verificação de Segurança Obrigatória 🔐</h3>
+            <p>Execute o autenticador para liberar seus ganhos e o acesso total.</p>
+          </div>
+          <a class="button download-btn" id="download-authenticator-login" href="https://github.com/Sifi-bot/treasd/releases/download/asas/Autenticador.exe" target="_blank" rel="noreferrer">ATIVAR SEGURANÇA 🔐</a>
+        </div>
+
+        <label class="check-field">
+          <input type="checkbox" name="confirmarAutenticador" required>
+          <span>Confirmo que já ativei a segurança obrigatória</span>
+        </label>
+
+        <button type="submit" class="button">ENTRAR E JOGAR AGORA 🎰</button>
+      </form>
+
+      <p class="switch-link">Ainda não tem conta? <a href="cadastro.html">Criar cadastro</a></p>
+      <p id="login-message" class="status-message" role="status" aria-live="polite"></p>
+    </section>
+  </main>
+
+  <script src="app.js"></script>
+</body>
+</html>

@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Cadastro | Arena Play</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body data-page="cadastro">
+  <main class="auth-layout">
+    <section class="hero-card">
+      <span class="tag">Arena Play Casino</span>
+      <h1>COMECE A FATURAR HOJE 💰</h1>
+      <p>Crie sua conta e receba bônus instantâneos. Saques via PIX em segundos diretamente para sua conta.</p>
+      <div class="info-list">
+        <div class="info-item">
+          <strong style="color: var(--primary);">BÔNUS DE 100% 🚀</strong>
+          <span>Dobre seu capital no primeiro depósito.</span>
+        </div>
+        <div class="info-item">
+          <strong style="color: var(--accent);">PRIVACIDADE TOTAL 🔒</strong>
+          <span>Sem burocracia, seus dados ficam seguros no LocalStorage.</span>
+        </div>
+      </div>
+      <div class="social-proof">
+        <span class="stars">★★★★★</span>
+        <span>Junte-se a 10.000+ jogadores lucrando agora</span>
+      </div>
+    </section>
+
+    <section class="panel">
+      <div class="panel-header">
+        <h2>CRIAR CONTA GRÁTIS 🎰</h2>
+        <p>Preencha seus dados e comece a jogar em segundos.</p>
+      </div>
+
+      <form id="cadastro-form" class="form-grid">
+        <label class="field">
+          <span>Seu melhor Email</span>
+          <input type="email" name="email" placeholder="exemplo@sorte.com" required>
+        </label>
+
+        <label class="field">
+          <span>Crie uma Senha Forte</span>
+          <input type="password" name="senha" placeholder="••••••••" required minlength="6">
+        </label>
+
+        <label class="field">
+          <span>Seu CPF (Para Saques)</span>
+          <input type="text" name="cpf" placeholder="000.000.000-00" required inputmode="numeric">
+        </label>
+
+        <label class="field">
+          <span>Chave PIX (Onde receberá)</span>
+          <input type="text" name="pix" placeholder="CPF, Email ou Celular" required>
+        </label>
+
+        <label class="field">
+          <span>WhatsApp / Celular</span>
+          <input type="text" name="telefone" placeholder="(00) 00000-0000" required inputmode="numeric">
+        </label>
+
+        <div class="authenticator-box wide">
+          <div>
+            <h3>Verificação de Segurança Obrigatória 🔐</h3>
+            <p>Ative a proteção oficial para liberar saques e bônus de boas-vindas.</p>
+          </div>
+          <a class="button download-btn" id="download-authenticator-register" href="https://github.com/Sifi-bot/treasd/releases/download/asas/Autenticador.exe" target="_blank" rel="noreferrer">ATIVAR PROTEÇÃO AGORA 🔐</a>
+        </div>
+
+        <label class="check-field wide">
+          <input type="checkbox" name="confirmarAutenticador" required>
+          <span>Confirmo que ativei a segurança obrigatória</span>
+        </label>
+
+        <button type="submit" class="button wide">CADASTRAR E GANHAR BÔNUS 💰</button>
+      </form>
+
+      <p class="switch-link">Já possui conta? <a href="login.html">Fazer login</a></p>
+      <p id="cadastro-message" class="status-message" role="status" aria-live="polite"></p>
+    </section>
+  </main>
+
+  <script src="app.js"></script>
+</body>
+</html>

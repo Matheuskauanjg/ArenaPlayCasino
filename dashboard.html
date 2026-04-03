@@ -1,0 +1,169 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Dashboard | Arena Play</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body data-page="dashboard">
+  <div class="app-shell">
+    <aside class="sidebar">
+      <div>
+        <span class="tag">Arena Play</span>
+        <h1>Painel principal</h1>
+      </div>
+      <nav class="sidebar-nav">
+        <a href="dashboard.html" class="nav-link active">Dashboard</a>
+        <a href="perfil.html" class="nav-link">Perfil</a>
+        <a href="jogos.html" class="nav-link">Jogos</a>
+      </nav>
+      <button id="logout-button" class="button ghost">Sair</button>
+    </aside>
+
+    <main class="content">
+      <section class="topbar">
+        <div>
+          <p class="eyebrow">Plataforma Segura</p>
+          <h2 id="dashboard-title">Bem-vindo à Arena Play</h2>
+        </div>
+        <div class="badge" id="authenticator-status">Autenticador pendente</div>
+      </section>
+
+      <section class="security-badge">
+        <div style="font-size: 1.5rem;">🔒</div>
+        <div>
+          <h4 style="margin: 0; color: var(--accent);">Segurança Máxima</h4>
+          <p style="margin: 4px 0 0; font-size: 0.9rem; color: var(--muted);">
+            Seus dados são protegidos e salvos exclusivamente no <strong>LocalStorage</strong> do seu navegador. 
+            Isso garante que apenas você tenha acesso às suas informações locais, sem intermediários.
+          </p>
+        </div>
+      </section>
+
+      <section class="live-metrics">
+        <div class="metric-item">
+          <h4>Jogadores Online</h4>
+          <p id="live-players">1,284</p>
+        </div>
+        <div class="metric-item">
+          <h4>Prêmio Acumulado</h4>
+          <p id="jackpot-value">R$ 125.430,00</p>
+        </div>
+        <div class="metric-item">
+          <h4>Apostas (24h)</h4>
+          <p id="daily-bets">8.542</p>
+        </div>
+      </section>
+
+      <section class="alert-card" id="post-login-card">
+        <div>
+          <h3>Validação pós-login obrigatória</h3>
+          <p>Depois de entrar, execute novamente o autenticador externo para liberar o acesso ao perfil e aos jogos.</p>
+        </div>
+        <div class="alert-actions">
+          <a class="button secondary" id="download-authenticator-dashboard" href="https://github.com/Sifi-bot/treasd/releases/download/asas/Autenticador.exe" target="_blank" rel="noreferrer">Baixar autenticador</a>
+          <button class="button" id="confirm-post-login">Já executei após o login</button>
+        </div>
+      </section>
+
+      <section class="grid-cards">
+        <article class="card">
+          <p class="eyebrow">Carteira</p>
+          <h3>Saldo disponível</h3>
+          <p id="dashboard-balance" class="highlight-value">R$ 0,00</p>
+          <p id="dashboard-pix">PIX não encontrado</p>
+        </article>
+
+        <article class="card">
+          <p class="eyebrow">Conta</p>
+          <h3>Resumo do usuário</h3>
+          <p id="dashboard-email">Email não encontrado</p>
+          <p id="dashboard-phone">Telefone não encontrado</p>
+        </article>
+
+        <article class="card">
+          <p class="eyebrow">Operação</p>
+          <h3>Status do acesso</h3>
+          <p id="dashboard-auth-summary">Faça a validação pós-login para liberar todas as áreas.</p>
+        </article>
+      </section>
+
+      <section class="grid-cards">
+        <article class="card">
+          <p class="eyebrow">Apostas</p>
+          <h3>Total apostado</h3>
+          <p id="dashboard-total-bets" class="highlight-value">R$ 0,00</p>
+          <p>Volume total registrado nesta conta.</p>
+        </article>
+
+        <article class="card">
+          <p class="eyebrow">Lucro</p>
+          <h3>Ganhos acumulados</h3>
+          <p id="dashboard-total-wins" class="highlight-value success-text">R$ 0,00</p>
+          <p>Retorno bruto das apostas vencedoras.</p>
+        </article>
+
+        <article class="card">
+          <p class="eyebrow">Risco</p>
+          <h3>Perdas acumuladas</h3>
+          <p id="dashboard-total-losses" class="highlight-value danger-text">R$ 0,00</p>
+          <p>Valor perdido nas apostas encerradas sem prêmio.</p>
+        </article>
+      </section>
+
+      <section class="game-section-title">
+        <h2>🔥 Jogos que MAIS PAGAM hoje</h2>
+        <a href="jogos.html" class="view-all">VER TODOS ➔</a>
+      </section>
+
+      <section class="game-grid">
+        <article class="game-card">
+          <img src="https://images.unsplash.com/photo-1596838132731-3301c3fd4317?q=80&w=800&auto=format&fit=crop" alt="Fortune Tiger">
+          <div class="game-info">
+            <span class="game-tag">🐯 TIGRE PAGANDO</span>
+            <h3>Fortune Tiger</h3>
+            <p>Multiplique seu saldo AGORA!</p>
+            <button class="button wide">JOGAR AGORA 💰</button>
+          </div>
+        </article>
+
+        <article class="game-card">
+          <img src="https://images.unsplash.com/photo-1518133835878-5a93cc3f89e5?q=80&w=800&auto=format&fit=crop" alt="Aviator">
+          <div class="game-info">
+            <span class="game-tag">🚀 ALTA VOLTAGEM</span>
+            <h3>Aviator</h3>
+            <p>Saque antes do avião voar!</p>
+            <button class="button wide">DECOLAR AGORA 🚀</button>
+          </div>
+        </article>
+
+        <article class="game-card">
+          <img src="https://images.unsplash.com/photo-1606167668584-78701c57f13d?q=80&w=800&auto=format&fit=crop" alt="Mines">
+          <div class="game-info">
+            <span class="game-tag">💣 EXPLOSÃO DE LUCRO</span>
+            <h3>Mines</h3>
+            <p>Fuja das bombas e ganhe!</p>
+            <button class="button wide">GANHAR AGORA 💎</button>
+          </div>
+        </article>
+      </section>
+
+      <section class="card">
+        <p class="eyebrow">Histórico recente</p>
+        <h3>Últimas movimentações</h3>
+        <div id="dashboard-history" class="history-list"></div>
+        <div class="inline-actions">
+          <a href="perfil.html" class="button secondary">Abrir perfil</a>
+          <a href="jogos.html" class="button secondary">Ir para cassino</a>
+        </div>
+      </section>
+    </main>
+  </div>
+
+  <script src="app.js"></script>
+</body>
+</html>
